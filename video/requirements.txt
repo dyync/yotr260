@@ -5,9 +5,9 @@ huggingface_hub
 psutil
 tqdm
 numpy
---extra-index-url https://download.pytorch.org/whl/cu124
-torch
-torchvision
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.1
+torchvision==0.18.1
 diffusers
 transformers
 tokenizer
